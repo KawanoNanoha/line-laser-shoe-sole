@@ -8,7 +8,7 @@ import os
 # 保存フォルダ
 # =====================
 
-base_dir = r"C:\Users\siro1\k22057nk\研究\line-laser-shoe-sole\image"
+base_dir = r"C:\Users\siro1\k22057nk\研究\line-laser-shoe-sole\image3"
 
 os.makedirs(base_dir, exist_ok=True)
 
