@@ -6,13 +6,13 @@ Servo servoPan;    // pin10
 int tiltPin = 9;
 int panPin = 10;
 
-const int scanStart = 50;
-const int scanEnd = 180;
+const int scanStart = 5;
+const int scanEnd = 175;
 const int scanStep = 2;
 
 // 中央位置（実機に合わせて調整）
-const int centerPos1 = 150;   // Tilt中央
-const int centerPos2 = 130;   // Pan中央
+const int centerPos1 = 90;   // Tilt中央
+const int centerPos2 = 90;   // Pan中央
 
 const int settleTime = 180;
 const int photoDelay = 800;
@@ -22,8 +22,8 @@ void setup() {
   Serial.begin(9600);
   
   // attachはsetup()の中、パルス幅を指定
-  servoPan.attach(panPin, 1000, 2000);
-  servoTilt.attach(tiltPin, 1000, 2000);
+  servoPan.attach(panPin, 500, 2400);
+  servoTilt.attach(tiltPin, 500, 2400);
 
   // 初期位置
   servoPan.write(centerPos2);
